@@ -70,6 +70,7 @@ img { max-width: 100%; }
 .publication-figure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 8px; margin-top: 7px; font-size: 11px; line-height: 1.4; color: var(--muted); }
 .figure-open-link { white-space: nowrap; }
 .publication-copy { min-width: 0; }
+.publication-copy:only-child { grid-column: 1 / -1; }
 .publication-copy h4 { margin: 0 0 7px; font-size: 17px; line-height: 1.45; font-weight: 650; letter-spacing: -.012em; }
 .publication-copy h4 a { color: inherit; }
 .publication-copy h4 a:hover { color: var(--green); }
